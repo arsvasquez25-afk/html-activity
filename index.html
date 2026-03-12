@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentals of Logic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <img src="/MMW/rosswaylogo.png" alt="Logo">
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="truthtable.html">Truth Table</a>
+            <a href="practice.html">Practice</a>
+        </div>
+    </nav>
+
+    <main class="rectangle">
+
+        <!--  HEADER  -->
+        <header>
+            <h1 style="text-align: center; padding-bottom: -20px;">Fundamentals of Logic</h1>
+        </header>
+
+        <!--  GEORGE BOOLE  -->
+        <section class="boole">
+            
+                <h2 style="text-align: center;">George Boole</h2>
+                <a href="https://plato.stanford.edu/entries/boole/" target="_blank" title="More About George">
+                <img src="images/goergie.jpg" alt="George Boole Portrait" id="GeorgeBoole">
+                </a>
+                <p style="text-align: center;">
+                    Advancement of symbolic logic as a mathematical discipline with application of 
+                    <mark><strong title="Declarative form: having the notion of truth">
+                    logical statements
+                    </strong></mark>.
+                </p>
+        </section>
+
+        <!--  INTRODUCTION  -->
+        <section style="padding-top: 20px;">
+        <h2>Logic</h2>
+            <ul>
+                <li><strong>Logic</strong> is known as the science of reasoning.</li>
+                <li>It is critical in effective communication, construction of valid arguments, and making decisions.</li>
+            </ul>
+        </section>
+
+        <!-- ================= STATEMENTS ================= -->
+        <section>
+            <h2>Statements</h2>
+
+    <details>
+        <summary>Simple Statement</summary>
+        <p>Conveys a <b>single</b> idea or thought.</p>
+    </details>
+
+    <details>
+        <summary>Compound Statement</summary>
+        <p>Delivers <b>two or more</b> ideas or thoughts.</p>
+    </details>
+        </section>
+
+        <!-- ================= LOGIC CONNECTIVES ================= -->
+        <section>
+            <h2>Logic Connectives and Symbols</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 25%;">Statement</th>
+                            <th style="width: 25%;">Connective</th>
+                            <th style="width: 20%;">Symbol</th>
+                            <th style="width: 30%;">Type</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>not p</td>
+                            <td>not</td>
+                            <td>~p</td>
+                            <td>Negation</td>
+                        </tr>
+                        <tr>
+                            <td>p and q</td>
+                            <td>and</td>
+                            <td>p ∧ q</td>
+                            <td>Conjunction</td>
+                        </tr>
+                        <tr>
+                            <td>p or q</td>
+                            <td>or</td>
+                            <td>p V q</td>
+                            <td>Disjunction</td>
+                        </tr>
+                        <tr>
+                            <td>If p, then q</td>
+                            <td>If...then...</td>
+                            <td>p → q</td>
+                            <td>Conditional</td>
+                        </tr>
+                        <tr>
+                            <td>p if and only if q</td>
+                            <td>If and only if</td>
+                            <td>p ↔ q</td>
+                            <td>Biconditional</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="example-box">
+            <h4>Example</h4>
+            <p><strong>Given:</strong> Let <em>p</em> = "It is raining" and <em>q</em> = "I bring an umbrella"</p>
+
+            <details>
+                <summary>1. What is <strong>~p</strong>?</summary>
+                <p>~p = "It is <strong>not</strong> raining"</p>
+            </details>
+
+            <details>
+                <summary>2. What is <strong>p ∧ q</strong>?</summary>
+                <p>p ∧ q = "It is raining <strong>and</strong> I bring an umbrella"</p>
+            </details>
+
+            <details>
+                <summary>3. What is <strong>p → q</strong>?</summary>
+                <p>p → q = "If it is raining, <strong>then</strong> I bring an umbrella"</p>
+            </details>
+        </div>
+
+        <p style="text-align: center; padding-top: 10px; color: dimgray; font-size: 12px;">To know Negation, Conjunction, Disjunction, Conditional, and Biconditional</p>
+
+        <a href="truthtable.html" target=_self title="View Tables">
+        <button class="centerbutton"><b>Truth Table</b></button>
+        </a>
+
+    </main>
+
+</body>
+</html>
